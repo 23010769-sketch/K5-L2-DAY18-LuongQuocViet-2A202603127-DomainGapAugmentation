@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: thêm 200 ảnh synthetic vào 30 ảnh thật giúp tăng AP50 trên ảnh thật nhờ có thêm tình huống huấn luyện.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: giảm synthetic từ 200 xuống 100 ảnh giúp bớt lấn át 30 ảnh thật và cải thiện AP50 thật so với thu1.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
